@@ -198,6 +198,12 @@
           "worksFor": {"@id": "https://centralnjurogynecology.com/#clinic"},
           "workLocation": {"@id": "https://centralnjurogynecology.com/#clinic"},
           "jobTitle": "Assistant Professor of Surgery, Division of Urology",
+          "isAcceptingNewPatients": true,
+          "hospitalAffiliation": {
+            "@type": "Hospital",
+            "name": "Robert Wood Johnson University Hospital",
+            "address": {"@type": "PostalAddress", "addressLocality": "New Brunswick", "addressRegion": "NJ", "addressCountry": "US"}
+          },
           "affiliation": {
             "@type": "MedicalOrganization",
             "name": "Rutgers Robert Wood Johnson Medical School",
@@ -205,9 +211,7 @@
           },
           "alumniOf": [
             {"@type": "EducationalOrganization", "name": "Rutgers Robert Wood Johnson Medical School"},
-            {"@type": "EducationalOrganization", "name": "Thomas Jefferson University Hospital"},
-            {"@type": "EducationalOrganization", "name": "NewYork-Presbyterian / Weill Cornell Medical Center"},
-            {"@type": "EducationalOrganization", "name": "NYU Langone Health"}
+            {"@type": "EducationalOrganization", "name": "Northwell Health"}
           ],
           "knowsAbout": [
             "Pelvic Organ Prolapse",
@@ -238,6 +242,52 @@
             "addressCountry": "US"
           },
           "telephone": "+17322357775"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://centralnjurogynecology.com/insurance.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Dr. Alexandra Tabakin accept Medicaid?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Medicaid is on the list of plans accepted at Dr. Tabakin's New Brunswick office, and so are the five NJ FamilyCare health plans: Aetna Better Health, Fidelis (WellCare), Horizon NJ Health, UnitedHealthcare Community Plan and WellPoint (Amerigroup). Plan networks change, so confirm your plan with the office at 732-235-7775 when you schedule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Dr. Tabakin accept Medicare?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Medicare is accepted, along with Aetna Medicare, Cigna Medicare and Humana Medicare."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which commercial insurance plans does Dr. Tabakin take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The accepted list includes Horizon Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare / Oxford and EmblemHealth, among the 28 plans shown above."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if my insurance is not on the list?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Call the office at 732-235-7775. Many plans are accepted under a parent network such as Multiplan or QualCare, and the staff can check your coverage before you book. Out-of-network and self-pay options are discussed case by case."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I bring to my first visit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bring your insurance card and a photo ID."
+              }
+            }
+          ]
         }
       ]
     }
@@ -254,8 +304,8 @@
     }
     </script>
     <style>
-        .ins p, .ins h2, .ins ul { max-width: 900px; margin-left: auto; margin-right: auto; }
-        .ins a { color: var(--primary-medium); }
+        .ins p, .ins h2, .ins h3, .ins ul { max-width: 900px; margin-left: auto; margin-right: auto; }
+        .ins a:not(.btn) { color: var(--primary-medium); }
     </style>
 </head>
 <body>
@@ -382,6 +432,17 @@
                 </ul>
             <h2 style="margin-top: 40px;">Not sure about your plan?</h2>
             <p>If your insurer is not listed, call the office. Many plans are accepted under a parent network (for example, Multiplan or QualCare), and the staff can check your coverage before you book. Out-of-network options and self-pay are discussed case by case.</p>
+            <h2 style="margin-top: 40px;">Common insurance questions</h2>
+            <h3>Does Dr. Alexandra Tabakin accept Medicaid?</h3>
+            <p>Yes. Medicaid is on the list of plans accepted at Dr. Tabakin's New Brunswick office, and so are the five NJ FamilyCare health plans: Aetna Better Health, Fidelis (WellCare), Horizon NJ Health, UnitedHealthcare Community Plan and WellPoint (Amerigroup). Plan networks change, so confirm your plan with the office at 732-235-7775 when you schedule.</p>
+            <h3>Does Dr. Tabakin accept Medicare?</h3>
+            <p>Yes. Medicare is accepted, along with Aetna Medicare, Cigna Medicare and Humana Medicare.</p>
+            <h3>Which commercial insurance plans does Dr. Tabakin take?</h3>
+            <p>The accepted list includes Horizon Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare / Oxford and EmblemHealth, among the 28 plans shown above.</p>
+            <h3>What if my insurance is not on the list?</h3>
+            <p>Call the office at 732-235-7775. Many plans are accepted under a parent network such as Multiplan or QualCare, and the staff can check your coverage before you book. Out-of-network and self-pay options are discussed case by case.</p>
+            <h3>What should I bring to my first visit?</h3>
+            <p>Bring your insurance card and a photo ID.</p>
             <div style="text-align: center; margin-top: 36px;"><a href="appointments.html" class="btn btn-primary">Request an Appointment</a></div>
         </section>
     </div>
