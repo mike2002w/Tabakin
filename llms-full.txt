@@ -1,6 +1,6 @@
 # Central NJ Urogynecology: full site text for AI assistants
 
-Dr. Alexandra Tabakin, MD, urologist and fellowship-trained urogynecologist, Rutgers Robert Wood Johnson Medical School, New Brunswick, NJ. Phone 732-235-7775. Generated from the live pages on 2026-11-02; the pages themselves are canonical.
+Dr. Alexandra Tabakin, MD, urologist and fellowship-trained urogynecologist, Rutgers Robert Wood Johnson Medical School, New Brunswick, NJ. Phone 732-235-7775. Generated from the live pages on 2026-11-18; the pages themselves are canonical.
 
 
 ---
@@ -75,7 +75,7 @@ URL: https://centralnjurogynecology.com/
  Genitourinary Syndrome
  Treatment for menopause-related symptoms
 
- See all 12 conditions →
+ Browse all conditions →
 
  How We Help
 
@@ -301,7 +301,7 @@ URL: https://centralnjurogynecology.com/conditions.html
 
  Dr. Tabakin diagnoses and treats the full range of pelvic floor disorders. Choose a condition to read about symptoms, causes, and treatment options.
 
- In short: Dr. Alexandra Tabakin, a urologist and fellowship-trained urogynecologist at Rutgers Robert Wood Johnson Medical School, treats pelvic floor and bladder conditions in women at 125 Paterson Street in New Brunswick, NJ: pelvic organ prolapse, urinary leakage with activity or with urgency, overactive bladder, recurrent urinary tract infections, urinary retention, vaginal fistula, urethral diverticulum, pelvic floor injury after childbirth, genitourinary syndrome of menopause, and complications from prior mesh surgery. She also treats men with an enlarged prostate (BPH). Most of these conditions have both non-surgical and surgical options.
+ In short: Dr. Alexandra Tabakin, a urologist and fellowship-trained urogynecologist at Rutgers Robert Wood Johnson Medical School, treats pelvic floor and bladder conditions in women at 125 Paterson Street in New Brunswick, NJ: pelvic organ prolapse, urinary leakage with activity or with urgency, overactive bladder, urinary retention, vaginal fistula, urethral diverticulum, pelvic floor injury after childbirth, genitourinary syndrome of menopause, and complications from prior mesh surgery. She also treats men with an enlarged prostate (BPH). Most of these conditions have both non-surgical and surgical options.
 
  Not sure which page fits your symptoms? Leakage with coughing, sneezing or exercise usually points to stress urinary incontinence; sudden urges and frequent trips to the bathroom to overactive bladder; a vaginal bulge or pelvic pressure to pelvic organ prolapse. If you are unsure, request an appointment and describe what you notice; the first visit is an evaluation.
 
@@ -309,7 +309,6 @@ URL: https://centralnjurogynecology.com/conditions.html
  Urinary LeakagePersonalized treatment for involuntary urine lossLearn more →
  Stress Urinary IncontinenceAdvanced solutions for bladder leakage during physical activityLearn more →
  Overactive BladderModern therapies for urgency and frequency symptomsLearn more →
- Recurrent UTIEvaluation and prevention strategies for frequent urinary tract infectionsLearn more →
  Urinary RetentionDiagnosis and treatment when the bladder does not empty completelyLearn more →
  Vaginal FistulaExpert repair of complex fistulasLearn more →
  Urethral DiverticulumSpecialized surgical treatmentLearn more →
@@ -518,9 +517,9 @@ URL: https://centralnjurogynecology.com/faq.html
 
 # Common Questions
 
- 82 questions patients ask about pelvic floor conditions, treatments, and visiting the office, answered in Dr. Tabakin's own pages. Each answer links to the page it comes from.
+ 78 questions patients ask about pelvic floor conditions, treatments, and visiting the office, answered in Dr. Tabakin's own pages. Each answer links to the page it comes from.
 
- Appointments · Pelvic Organ Prolapse · Urinary Leakage · Stress Urinary Incontinence · Overactive Bladder · Recurrent Urinary Tract Infections · Urinary Retention & Voiding Dysfunction · Vaginal Fistula · Urethral Diverticulum · Maternal Pelvic Floor Trauma · Genitourinary Syndrome of Menopause · Mesh Complications · Benign Prostatic Hyperplasia (BPH) · Robotic Surgery · Vaginal Surgery · Prolapse Surgery · Midurethral Sling · Urethral Bulking · Sacral Neuromodulation · Bladder Botox · Posterior Tibial Nerve Stimulation
+ Appointments · Pelvic Organ Prolapse · Urinary Leakage · Stress Urinary Incontinence · Overactive Bladder · Urinary Retention & Voiding Dysfunction · Vaginal Fistula · Urethral Diverticulum · Maternal Pelvic Floor Trauma · Genitourinary Syndrome of Menopause · Mesh Complications · Benign Prostatic Hyperplasia (BPH) · Robotic Surgery · Vaginal Surgery · Prolapse Surgery · Midurethral Sling · Urethral Bulking · Sacral Neuromodulation · Bladder Botox · Posterior Tibial Nerve Stimulation
 
 ## Appointments, insurance and visiting the office
 
@@ -626,22 +625,6 @@ First, your doctor will perform a history and physical examination. While a pati
 Treating overactive bladder requires a personalized approach. Your doctor will work with you to create a treatment plan tailored to your needs. Conservative treatment for overactive bladder include behavioral modifications, such as dietary and fluid changes, and pelvic floor physical therapy. Pharmacologic treatment includes the addition of medications such as beta-3 agonists or anti-cholinergic drugs. Minimally-invasive treatment involves ambulatory procedures including bladder botox, sacral neuromodulation, implantable tibial nerve stimulation and posterior tibial nerve stimulation.
 
  Read the full Overactive Bladder page →
-
-## Recurrent Urinary Tract Infections
-
-### What are recurrent UTIs?
-Recurrent urinary tract infections (UTIs) are defined as having two or more infections in six months or three or more in one year. These frequent infections can significantly impact quality of life and may indicate an underlying condition that needs to be addressed.
-
-### What are the symptoms of recurrent UTIs?
-Frequent, urgent need to urinate Burning sensation during urination Cloudy or strong-smelling urine Pelvic pain or pressure Blood in urine Low-grade fever
-
-### What causes recurrent UTIs?
-Women are more prone to recurrent UTIs due to anatomical factors. Other risk factors include pelvic organ prolapse, incomplete bladder emptying, menopause, sexual activity, and certain types of birth control. Dr. Tabakin specializes in identifying and treating the underlying causes of recurrent UTIs.
-
-### How are recurrent UTIs treated?
-Treatment may include lifestyle modifications, vaginal estrogen therapy for postmenopausal women, preventive antibiotics, treatment of underlying conditions like prolapse, and other specialized interventions based on the cause of recurrent infections.
-
- Read the full Recurrent Urinary Tract Infections page →
 
 ## Urinary Retention & Voiding Dysfunction
 
@@ -1569,8 +1552,6 @@ URL: https://centralnjurogynecology.com/genitourinary-syndrome.html
 
  Page updated October 2026.
 
- Related pages: Recurrent UTI
-
  Schedule a Consultation
 
 ---
@@ -1670,60 +1651,6 @@ URL: https://centralnjurogynecology.com/urinary-retention.html
  Page updated October 2026.
 
  Related pages: Sacral Neuromodulation
-
- Schedule a Consultation
-
----
-
-## Recurrent UTI Treatment for Women, New Brunswick NJ
-URL: https://centralnjurogynecology.com/recurrent-uti.html
-
->
-
- Home›Conditions›Recurrent Urinary Tract Infections
-
-# Recurrent Urinary Tract Infections
-
- Evaluation and prevention strategies for frequent urinary tract infections with Dr. Tabakin in New Brunswick, NJ.
-
- In short: Recurrent urinary tract infections mean two or more infections in six months or three or more in a year. Dr. Alexandra Tabakin, a urologist and fellowship-trained urogynecologist in New Brunswick, NJ, looks for the underlying cause and treats it with lifestyle changes, vaginal estrogen after menopause, preventive antibiotics, or treatment of conditions such as prolapse.
-
-## What are recurrent UTIs?
-
- Recurrent urinary tract infections (UTIs) are defined as having two or more infections in six months or three or more in one year. These frequent infections can significantly impact quality of life and may indicate an underlying condition that needs to be addressed.
-
- Talk to a specialist. Dr. Tabakin sees new patients at her New Brunswick office, in the Clinical Academic Building at Rutgers Robert Wood Johnson Medical School.
-
- Request an Appointment
- Call 732-235-7775
-
-### What are the symptoms of recurrent UTIs?
-
-- Frequent, urgent need to urinate
-
-- Burning sensation during urination
-
-- Cloudy or strong-smelling urine
-
-- Pelvic pain or pressure
-
-- Blood in urine
-
-- Low-grade fever
-
-### What causes recurrent UTIs?
-
- Women are more prone to recurrent UTIs due to anatomical factors. Other risk factors include pelvic organ prolapse, incomplete bladder emptying, menopause, sexual activity, and certain types of birth control. Dr. Tabakin specializes in identifying and treating the underlying causes of recurrent UTIs.
-
-### How are recurrent UTIs treated?
-
- Treatment may include lifestyle modifications, vaginal estrogen therapy for postmenopausal women, preventive antibiotics, treatment of underlying conditions like prolapse, and other specialized interventions based on the cause of recurrent infections.
-
- Learn more from the National Institute of Diabetes and Digestive and Kidney Diseases, Bladder Infection (UTI) in Adults.
-
- Page updated October 2026.
-
- Related pages: Genitourinary Syndrome of Menopause
 
  Schedule a Consultation
 
