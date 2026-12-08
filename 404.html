@@ -45,7 +45,9 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap"></noscript>
     <link rel="stylesheet" href="site.css">
     <style id="booking-css">
         /* Inline booking block placed after the first paragraph of each service page */
@@ -165,7 +167,7 @@
                 <a href="reviews.html" class="nf-card"><strong>Patient reviews</strong><span>What patients say on Google</span></a>
                 <a href="appointments.html" class="nf-card"><strong>Request an appointment</strong><span>Online request form, insurance list, and directions</span></a>
             </div>
-            <p style="text-align: center; margin-top: 34px; font-size: 17px;">Prefer to call? <a href="tel:732-235-7775" style="color: var(--primary-medium); font-weight: 600;" onclick="gtag('event', 'phone_click', {'event_category': 'contact', 'event_label': '404 Page'});">732-235-7775</a>, Monday to Friday, 9am to 5pm.</p>
+            <p style="text-align: center; margin-top: 34px; font-size: 17px;">Prefer to call? <a href="tel:732-235-7775" style="color: var(--primary-medium); font-weight: 600;" onclick="gtag('event', 'phone_click', {'event_category': 'contact', 'event_label': '404 Page'});">732-235-7775</a>, Monday to Friday, 8:30am to 4pm.</p>
         </section>
     </div>
     </main>
@@ -182,7 +184,7 @@
                     <strong>Phone:</strong> <a href="tel:732-235-7775">732-235-7775</a>
                 </p>
                 <div class="footer-facts">
-                <p><strong>Hours:</strong> Monday to Friday, 9:00am to 5:00pm</p>
+                <p><strong>Hours:</strong> Monday to Friday, 8:30am to 4:00pm</p>
                 <p><strong>Insurance:</strong> Horizon BCBS, Aetna, Cigna, UnitedHealthcare/Oxford, Medicare, Medicaid and 20+ more plans. <a href="insurance.html">See all plans</a></p>
                 </div>
             </div>

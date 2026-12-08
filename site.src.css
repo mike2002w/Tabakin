@@ -2538,3 +2538,13 @@ footer {
         bottom: 16px;
     }
 }
+
+.hero-kicker {
+    display: block;
+    margin-top: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.4em;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+}

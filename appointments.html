@@ -61,7 +61,9 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;700&display=swap"></noscript>
     <link rel="stylesheet" href="site.css">
     <style id="booking-css">
         /* Inline booking block placed after the first paragraph of each service page */
@@ -121,8 +123,8 @@
           "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "09:00",
-            "closes": "17:00"
+            "opens": "08:30",
+            "closes": "16:00"
           },
           "acceptedInsurance": [
             "Aetna",
@@ -264,7 +266,7 @@
           "name": "What are the office hours?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Monday to Friday, 9:00am to 5:00pm."
+            "text": "Monday to Friday, 8:30am to 4:00pm."
           }
         },
         {
@@ -452,7 +454,7 @@
             <div class="common-q" id="faq">
                 <h2 style="text-align: center; margin-bottom: 18px;">Common Questions</h2>
                 <details><summary>How do I request an appointment?</summary><p>Use the request form on this page or call 732-235-7775. Your request goes privately to the office staff and is used only to schedule your visit.</p></details>
-                <details><summary>What are the office hours?</summary><p>Monday to Friday, 9:00am to 5:00pm.</p></details>
+                <details><summary>What are the office hours?</summary><p>Monday to Friday, 8:30am to 4:00pm.</p></details>
                 <details><summary>Where is the office, and where do I park?</summary><p>The office is in the Clinical Academic Building at Rutgers Robert Wood Johnson Medical School, 125 Paterson Street, Suite 4100, New Brunswick, NJ 08901, minutes from Route 18 and Exit 9 of the New Jersey Turnpike. Public parking is available near the building; allow a few extra minutes to park.</p></details>
                 <details><summary>Which insurance plans are accepted?</summary><p>Most major plans, including Horizon Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare/Oxford, Medicare and Medicaid; the full list of accepted plans is on this page. Please confirm your specific plan with the office when you schedule.</p></details>
                 <details><summary>What should I bring to my first visit?</summary><p>Your insurance card and photo ID, a list of your current medications, and any relevant prior records or imaging, if available.</p></details>
@@ -505,7 +507,7 @@
                 <table class="facts">
                     <tr><th>Office</th><td>Clinical Academic Building at Rutgers Robert Wood Johnson Medical School, 125 Paterson Street, Suite 4100, New Brunswick, NJ 08901</td></tr>
                     <tr><th>Phone</th><td><a href="tel:732-235-7775">732-235-7775</a></td></tr>
-                    <tr><th>Hours</th><td>Monday to Friday, 9:00am to 5:00pm</td></tr>
+                    <tr><th>Hours</th><td>Monday to Friday, 8:30am to 4:00pm</td></tr>
                     <tr><th>Parking</th><td>Public parking near the building; allow a few extra minutes</td></tr>
                     <tr><th>Directions</th><td>Minutes from Route 18 and Exit 9 of the New Jersey Turnpike. <a href="https://www.google.com/maps/dir/?api=1&destination=125+Paterson+Street,+New+Brunswick,+NJ+08901" target="_blank" rel="noopener">Get directions</a></td></tr>
                     <tr><th>Insurance</th><td>Most major plans, including Horizon BCBS, Aetna, Cigna, UnitedHealthcare/Oxford, Medicare and Medicaid. <a href="#insurance">Full list</a></td></tr>
@@ -527,7 +529,7 @@
                 </p>
 
                 <h3 style="margin-top: 30px; margin-bottom: 15px;">Office Hours</h3>
-                <p>Monday to Friday, 9:00am to 5:00pm</p>
+                <p>Monday to Friday, 8:30am to 4:00pm</p>
 
                 <h3 style="margin-top: 30px; margin-bottom: 15px;">Getting Here</h3>
                 <iframe src="https://www.google.com/maps?q=125+Paterson+Street,+New+Brunswick,+NJ+08901&output=embed"
@@ -565,7 +567,7 @@
                     <strong>Phone:</strong> <a href="tel:732-235-7775">732-235-7775</a>
                 </p>
                 <div class="footer-facts">
-                <p><strong>Hours:</strong> Monday to Friday, 9:00am to 5:00pm</p>
+                <p><strong>Hours:</strong> Monday to Friday, 8:30am to 4:00pm</p>
                 <p><strong>Insurance:</strong> Horizon BCBS, Aetna, Cigna, UnitedHealthcare/Oxford, Medicare, Medicaid and 20+ more plans. <a href="insurance.html">See all plans</a></p>
                 </div>
             </div>

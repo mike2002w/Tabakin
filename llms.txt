@@ -3,7 +3,7 @@
 > Fellowship-trained urogynecologist in New Brunswick, New Jersey, treating
 > bladder leakage, pelvic organ prolapse, and pelvic floor conditions in women.
 > Also sees men with BPH and voiding dysfunction. Full page text for
-> assistants: https://centralnjurogynecology.com/llms-full.txt
+> assistants: [llms-full.txt](https://centralnjurogynecology.com/llms-full.txt)
 
 ## Who
 
@@ -22,7 +22,7 @@
 - Office: Clinical Academic Building at Rutgers Robert Wood Johnson Medical
   School, 125 Paterson Street, Suite 4100, New Brunswick, NJ 08901
 - Phone (appointments): 732-235-7775
-- Hours: Monday to Friday, 9:00am to 5:00pm
+- Hours: Monday to Friday, 8:30am to 4:00pm
 - Parking: public parking near the building; minutes from Route 18 and Exit 9
   of the New Jersey Turnpike
 - Insurance: most major plans accepted, including Horizon BCBS, Aetna, Cigna,
@@ -44,7 +44,7 @@ Urinary leakage and incontinence (stress and urge), overactive bladder,
 pelvic organ prolapse, urinary retention, vaginal fistula, urethral
 diverticulum, mesh complications, maternal pelvic floor trauma,
 genitourinary syndrome of menopause, BPH.
-Index: https://centralnjurogynecology.com/conditions.html
+Index: [All conditions](https://centralnjurogynecology.com/conditions.html)
 
 ## Treatments offered
 
@@ -52,22 +52,22 @@ Pelvic floor physical therapy referral, pessary fitting, bladder Botox,
 sacral neuromodulation, posterior tibial nerve stimulation, midurethral
 sling, urethral bulking, robotic and vaginal prolapse surgery, mesh removal
 and revision surgery.
-Index: https://centralnjurogynecology.com/treatments.html
+Index: [All treatments](https://centralnjurogynecology.com/treatments.html)
 
 ## Key pages
 
-- Home: https://centralnjurogynecology.com/
-- About Dr. Tabakin: https://centralnjurogynecology.com/about.html
-- Patient reviews (from Google): https://centralnjurogynecology.com/reviews.html
-- All conditions: https://centralnjurogynecology.com/conditions.html
-- All treatments: https://centralnjurogynecology.com/treatments.html
-- Appointments and directions: https://centralnjurogynecology.com/appointments.html
-- Insurance plans accepted: https://centralnjurogynecology.com/insurance.html
-- Common questions (all FAQs in one place): https://centralnjurogynecology.com/faq.html
-- Research and publications (PubMed-indexed): https://centralnjurogynecology.com/publications.html
-- Urinary leakage: https://centralnjurogynecology.com/urinary-leakage.html
-- Pelvic organ prolapse: https://centralnjurogynecology.com/pelvic-organ-prolapse.html
-- Overactive bladder: https://centralnjurogynecology.com/overactive-bladder.html
+- [Home](https://centralnjurogynecology.com/)
+- [About Dr. Tabakin](https://centralnjurogynecology.com/about.html)
+- [Patient reviews (from Google)](https://centralnjurogynecology.com/reviews.html)
+- [All conditions](https://centralnjurogynecology.com/conditions.html)
+- [All treatments](https://centralnjurogynecology.com/treatments.html)
+- [Appointments and directions](https://centralnjurogynecology.com/appointments.html)
+- [Insurance plans accepted](https://centralnjurogynecology.com/insurance.html)
+- [Common questions (all FAQs in one place)](https://centralnjurogynecology.com/faq.html)
+- [Research and publications (PubMed-indexed)](https://centralnjurogynecology.com/publications.html)
+- [Urinary leakage](https://centralnjurogynecology.com/urinary-leakage.html)
+- [Pelvic organ prolapse](https://centralnjurogynecology.com/pelvic-organ-prolapse.html)
+- [Overactive bladder](https://centralnjurogynecology.com/overactive-bladder.html)
 
 ## Structured data
 

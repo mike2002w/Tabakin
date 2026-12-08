@@ -1,6 +1,6 @@
 # Central NJ Urogynecology: full site text for AI assistants
 
-Dr. Alexandra Tabakin, MD, urologist and fellowship-trained urogynecologist, Rutgers Robert Wood Johnson Medical School, New Brunswick, NJ. Phone 732-235-7775. Generated from the live pages on 2026-11-18; the pages themselves are canonical.
+Dr. Alexandra Tabakin, MD, urologist and fellowship-trained urogynecologist, Rutgers Robert Wood Johnson Medical School, New Brunswick, NJ. Phone 732-235-7775. Generated from the live pages on 2026-12-07; the pages themselves are canonical.
 
 
 ---
@@ -10,7 +10,7 @@ URL: https://centralnjurogynecology.com/
 
 > Dr. Alexandra Tabakin is a fellowship-trained urogynecologist in New Brunswick, NJ, treating bladder leakage, prolapse, and pelvic floor conditions in women.
 
-# Central NJ Urogynecology
+# Central NJ Urogynecology Urogynecologist in New Brunswick, New Jersey
 
 Are you looking for world-class urogynecology care at an academic center? Dr. Alexandra Tabakin has helped hundreds of women regain their confidence and quality of life. She offers comprehensive care for pelvic floor disorders including bladder and uterine prolapse, incontinence, urethral diverticula, bladder fistulas, mesh complications, and many more.
 
@@ -22,7 +22,7 @@ New patient visits: Request an appointment or call 732-235-7775
 
 Office: Clinical Academic Building, 125 Paterson St, Suite 4100, New Brunswick, NJ 08901
 
-Hours: Monday to Friday, 9:00am to 5:00pm
+Hours: Monday to Friday, 8:30am to 4:00pm
 
 Insurance: Horizon BCBS, Aetna, Cigna, UnitedHealthcare/Oxford, Medicare, Medicaid and 20+ more. See all plans
 
@@ -536,7 +536,7 @@ Use the request form on this page or call 732-235-7775. Your request goes privat
 
 ### What are the office hours?
 
-Monday to Friday, 9:00am to 5:00pm.
+Monday to Friday, 8:30am to 4:00pm.
 
 ### Where is the office, and where do I park?
 
@@ -1186,9 +1186,29 @@ The treatment for pelvic organ prolapse depends on your type of prolapse, severi
 
 Pelvic organ prolapse: treatment options
 
+### Prolapse treatment options, one by one
+
+Observation. Prolapse that does not bother you does not have to be treated. Many women choose to watch it and come back if their symptoms change.
+
+Pelvic floor physical therapy. A pelvic floor physical therapist teaches exercises that strengthen the muscles supporting the pelvic organs. It has no downtime and can be combined with any other option.
+
+Pessary. A pessary is a removable silicone device, fitted in the office, that holds the prolapsed organs in place. Some women remove and clean it themselves and others return to the office for pessary care. It suits women who want to avoid or delay surgery.
+
+Vaginal surgery. Vaginal surgery repairs prolapse through the vagina, without abdominal incisions. It can include a vaginal hysterectomy, a ligament suspension, and repair of a dropped bladder or rectum.
+
+Robotic surgery. Robotic surgery repairs prolapse through a few small abdominal incisions. Whether mesh is used depends on the type of prolapse and the operation; Dr. Tabakin reviews options with and without mesh. The prolapse surgery page covers the hospital stay and recovery.
+
+### Which prolapse treatment is right for me?
+
+It depends on which organs have dropped, how far, how much the symptoms bother you, your general health, any prior pelvic surgery, and what matters most to you. Many women start with a pessary or physical therapy and consider surgery only if symptoms still bother them. The first visit is an evaluation and a conversation, not a commitment to surgery.
+
+### When should I see a specialist for prolapse?
+
+See a urogynecologist if you feel or see a bulge at the vaginal opening, have pelvic pressure that worsens through the day, or have trouble emptying your bladder or bowels. Symptoms tend to progress gradually, so there is time to learn about every option.
+
 Learn more from the American Urogynecologic Society patient site, Voices for PFD: Pelvic Organ Prolapse (https://www.voicesforpfd.org/pelvic-organ-prolapse/).
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Prolapse Surgery · Robotic Surgery · Vaginal Surgery
 
@@ -1206,7 +1226,7 @@ Not always. Many women do well with a pessary, a removable support device fitted
 
 ### How do I make an appointment?
 
-Call 732-235-7775, Monday to Friday, 9am to 5pm, or use the Request an Appointment link to send a request online. There is no need to include medical details in the online form.
+Call 732-235-7775, Monday to Friday, 8:30am to 4pm, or use the Request an Appointment link to send a request online. There is no need to include medical details in the online form.
 
 
 ---
@@ -1274,9 +1294,27 @@ In order to determine the type of urinary incontinence that you have, your docto
 
 Treatment for urinary incontinence depends on what type of urinary incontinence you have. Generally, patients may be offered non-surgical options (such as lifestyle modifications or physical therapy) or surgical options. Based on your history, examination, lifestyle, and goals, you and your doctor will come up with a personalized plan.
 
+## Treatment by type of leakage
+
+Stress incontinence. Leakage with coughing, sneezing or exercise is treated with pelvic floor physical therapy, a pessary, urethral bulking or a midurethral sling. See stress urinary incontinence treatment.
+
+Urge incontinence. Leakage that comes with a sudden urge is treated with behavioral changes, medication, tibial nerve stimulation, bladder Botox or sacral neuromodulation. See overactive bladder treatment.
+
+Mixed incontinence. When both types are present, treatment usually starts with whichever one bothers you more.
+
+Overflow incontinence. When the bladder does not empty, treatment is aimed at the cause of the poor emptying. See urinary retention.
+
+## What can I do before my visit?
+
+Keep a bladder diary for a few days: note when you urinate, when you leak, what you were doing at the time, and what you drank. Bring it with a list of your medications. It helps Dr. Tabakin tell which type of leakage you have.
+
+## When should I see a specialist for urinary leakage?
+
+See a specialist when leakage limits exercise, work, travel or sleep, or when you are planning your day around bathrooms and pads. Leakage is common, and it is treatable at any age.
+
 Learn more from the American Urogynecologic Society patient site, Voices for PFD: Bladder Control (https://www.voicesforpfd.org/bladder-control/).
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Stress Urinary Incontinence · Overactive Bladder
 
@@ -1430,11 +1468,31 @@ Pharmacologic treatment includes the addition of medications such as beta-3 agon
 
 Minimally-invasive treatment involves ambulatory procedures including bladder botox, sacral neuromodulation, implantable tibial nerve stimulation and posterior tibial nerve stimulation.
 
+## Overactive bladder treatment options, one by one
+
+Behavioral changes and pelvic floor therapy. The first step is usually adjusting what and when you drink, cutting back on bladder irritants, training the bladder to wait longer between trips, and pelvic floor physical therapy.
+
+Medication. Two families of medication calm the bladder: beta-3 agonists and anticholinergic drugs. Dr. Tabakin reviews the benefits and side effects of each with you.
+
+Posterior tibial nerve stimulation. PTNS is an office treatment that stimulates a nerve at the ankle through a fine needle, in a series of short sessions.
+
+Bladder Botox. Bladder Botox is an in-office injection into the bladder wall, done through a small camera, that relaxes the bladder muscle.
+
+Sacral neuromodulation. Sacral neuromodulation uses a small implanted device that sends mild signals to the nerves that control the bladder.
+
+## Do I have to try medication before a procedure?
+
+Usually, yes. Bladder Botox, nerve stimulation and sacral neuromodulation are traditionally offered after behavioral changes and medication have not given enough relief. Dr. Tabakin will review what you have already tried and what makes sense next.
+
+## When should I see a specialist for overactive bladder?
+
+See a specialist when urgency, frequent trips, waking at night or leakage interferes with your work, sleep or daily life, or when first treatments have not helped. A visit starts with a history, an exam and a urine test.
+
 Learn more from the American Urogynecologic Society patient site, Voices for PFD: Urgency Incontinence and Overactive Bladder (https://www.voicesforpfd.org/bladder-control/urgency-incontinence-overactive-bladder/).
 
 Related research by Dr. Tabakin: Third-Line Overactive Bladder Therapies on TikTok: What Does the Public Learn? (https://pubmed.ncbi.nlm.nih.gov/38118059/) (Urogynecology, 2024), a study of the quality and accuracy of TikTok videos about bladder Botox, sacral neuromodulation and tibial nerve stimulation; Yearly Trends of Overactive Bladder Medication Usage (https://pubmed.ncbi.nlm.nih.gov/37145398/) (Urology Practice, 2021), an analysis of national prescribing patterns for overactive bladder medications. See all publications.
 
-Page updated November 2026.
+Page updated December 2026.
 
 Schedule a Consultation
 
@@ -1482,9 +1540,21 @@ Vaginal fistulas are typically repaired surgically through the vagina. This proc
 
 If a patient presents with a clean fistula and is in good health, the success rate of fistula surgery is high. The procedure, like any surgery, does carry the risk of bleeding, infection and damage to surrounding organs.
 
+## How is a vaginal fistula diagnosed?
+
+Diagnosis starts with a pelvic exam to see where the leakage is coming from. Tests can include filling the bladder with colored dye, a look inside the bladder and urethra with a small camera (cystoscopy), and imaging to map the opening before repair.
+
+## What should I expect after fistula repair?
+
+After repair of a fistula between the bladder and the vagina, a catheter stays in the bladder while the repair heals. Dr. Tabakin will explain how long the catheter stays, what activity to avoid, and when to return for follow-up.
+
+## When should I see a specialist for a fistula?
+
+See a urogynecologist if you have constant leakage of urine from the vagina, or stool or gas passing through the vagina, especially after pelvic surgery or childbirth. A fistula found early has more treatment options.
+
 Learn more from the International Urogynecological Association patient site, Your Pelvic Floor: Genitourinary Fistula (https://www.yourpelvicfloor.org/conditions/genitourinary-fistula/).
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Vaginal Surgery
 
@@ -1564,9 +1634,21 @@ Other tools used to diagnose a UD include:
 
 Urethral diverticulum is treated by a urethral diverticulectomy, in which the protrusion on the urethra is surgically removed. In some instances, the surgeon may be able to drain the contents of the sac rather than removing the UD completely. After your surgery, you will most likely need a course of antibiotics and to use a catheter for several weeks while you heal from the procedure.
 
+## What should I expect at an evaluation?
+
+The visit starts with a conversation about your symptoms and a pelvic exam. Imaging, most often an MRI, shows the size and position of the pocket and helps plan treatment. Dr. Tabakin may also order tests of how the bladder and urethra are working.
+
+## Does every urethral diverticulum need surgery?
+
+No. Not everyone with a urethral diverticulum has symptoms, and one that is not bothering you can be watched with regular follow-up. Surgery is for symptoms such as pain, recurring infections, leakage or discharge.
+
+## Why see a specialist for urethral diverticulum?
+
+Urethral diverticulum is rare, and its symptoms overlap with more common bladder conditions, so it can take time to be diagnosed. Dr. Tabakin trained in both urology and urogynecology and treats conditions of the female urethra, including diverticulum.
+
 Learn more from the Cleveland Clinic health library, Urethral Diverticulum (https://my.clevelandclinic.org/health/diseases/16383-urethral-diverticulum).
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Vaginal Surgery
 
@@ -1760,9 +1842,21 @@ Dr. Tabakin evaluates mesh complications for patients across central New Jersey.
 
 Dr. Tabakin specializes in the evaluation and treatment of mesh complications. Treatment options may include conservative management, mesh removal (partial or complete), or reconstructive surgery. Each case is evaluated individually to determine the best approach.
 
+### How are mesh complications evaluated?
+
+The visit starts with your history: which operation you had, when, and what has changed since. A pelvic exam looks for tender areas and for mesh that can be seen or felt. Depending on your symptoms, Dr. Tabakin may also look inside the bladder with a small camera (cystoscopy) or order imaging.
+
+### Does all of the mesh need to be removed?
+
+Not always. Treatment is matched to the problem. Some complications are managed without surgery, some are treated by removing only the portion of mesh that is causing trouble, and some call for complete removal and reconstruction. Dr. Tabakin reviews the benefits and risks of each approach for your situation.
+
+### What should I bring to my visit?
+
+Bring the operative report from your original surgery if you can get it, the name of the mesh product if you know it, records of any later procedures, and a list of your symptoms and when they started. Your surgeon or the hospital where the surgery was done can provide the operative report.
+
 Learn more from the American Urogynecologic Society patient site, Voices for PFD: Mesh (https://www.voicesforpfd.org/mesh/).
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Vaginal Surgery · Robotic Surgery
 
@@ -1814,11 +1908,33 @@ Dr. Tabakin evaluates urinary retention and voiding problems at her New Brunswic
 
 Urinary retention can be caused by various factors including pelvic organ prolapse, neurological conditions, medications, prior pelvic surgery, or bladder dysfunction. Dr. Tabakin will perform a thorough evaluation to identify the underlying cause and develop an appropriate treatment plan.
 
+### How is urinary retention diagnosed?
+
+Evaluation starts with your history, a review of your medications, and a pelvic exam. Tests can include a urine test, a measurement of how much urine is left in the bladder after you urinate, bladder function testing (urodynamics), and a look inside the bladder with a small camera (cystoscopy).
+
+### How is urinary retention treated?
+
+Treatment depends on the cause.
+
+Medication review. Some medicines make it harder for the bladder to empty. Changing the dose or the medicine, together with the doctor who prescribed it, can help.
+
+Treating prolapse. When pelvic organ prolapse blocks the urethra, a pessary or surgery can restore emptying.
+
+Pelvic floor physical therapy. Therapy helps when the pelvic floor muscles do not relax during urination.
+
+Catheterization. A catheter drains the bladder. Some patients are taught to pass a small catheter themselves a few times a day; others need a catheter for a short time.
+
+Sacral neuromodulation. Sacral neuromodulation is an option for some patients whose bladder does not empty and who have no blockage.
+
+### When is urinary retention urgent?
+
+If you suddenly cannot urinate at all, especially with pain or pressure in the lower belly, seek medical care right away at an emergency department. Retention that builds slowly should still be evaluated, because a bladder that does not empty can lead to infections and other problems.
+
 Learn more from the National Institute of Diabetes and Digestive and Kidney Diseases, Urinary Retention (https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention).
 
 Related research by Dr. Tabakin: Consensus expert recommendations for management of urinary dysfunction in Parkinson disease (https://pubmed.ncbi.nlm.nih.gov/42716874/) (Parkinsonism & Related Disorders, 2026), expert consensus recommendations on evaluating and managing urinary problems in Parkinson disease; Does deep brain stimulation improve Parkinson's disease-related lower urinary tract symptoms and voiding dysfunction? (https://pubmed.ncbi.nlm.nih.gov/34522701/) (Bladder, 2021), a review of deep brain stimulation and urinary symptoms in Parkinson's disease; Treatment of Urethral Stricture Disease in Women: Nonsystematic Review of Surgical Techniques and Intraoperative Considerations (https://pubmed.ncbi.nlm.nih.gov/34189132/) (Research and Reports in Urology, 2021), a review of surgical repair of urethral stricture in women, a rare cause of voiding problems. See all publications.
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Sacral Neuromodulation
 
@@ -2346,7 +2462,7 @@ Use the request form on this page or call 732-235-7775. Your request goes privat
 
 ### What are the office hours?
 
-Monday to Friday, 9:00am to 5:00pm.
+Monday to Friday, 8:30am to 4:00pm.
 
 ### Where is the office, and where do I park?
 
@@ -2434,7 +2550,7 @@ Office: Clinical Academic Building at Rutgers Robert Wood Johnson Medical School
 
 Phone: 732-235-7775
 
-Hours: Monday to Friday, 9:00am to 5:00pm
+Hours: Monday to Friday, 8:30am to 4:00pm
 
 Parking: Public parking near the building; allow a few extra minutes
 
@@ -2464,7 +2580,7 @@ Our New Brunswick office serves patients from across Central New Jersey, includi
 
 ### Office Hours
 
-Monday to Friday, 9:00am to 5:00pm
+Monday to Friday, 8:30am to 4:00pm
 
 ### Getting Here
 
