@@ -1,6 +1,6 @@
 # Central NJ Urogynecology: full site text for AI assistants
 
-Dr. Alexandra Tabakin, MD, urologist and fellowship-trained urogynecologist, Rutgers Robert Wood Johnson Medical School, New Brunswick, NJ. Phone 732-235-7775. Generated from the live pages on 2026-12-07; the pages themselves are canonical.
+Dr. Alexandra Tabakin, MD, urologist and fellowship-trained urogynecologist, Rutgers Robert Wood Johnson Medical School, New Brunswick, NJ. Phone 732-235-7775. Generated from the live pages on 2026-12-08; the pages themselves are canonical.
 
 
 ---
@@ -177,6 +177,16 @@ Get to Know Dr. Tabakin
 ## A Personal Introduction
 
 Meet Dr. Alexandra Tabakin
+
+### Read the video transcript
+
+My name is Dr. Alexandra Tabakin, and I'm a urologist and a fellowship-trained urogynecologist. I'm an assistant professor of surgery at Rutgers Robert Wood Johnson Medical School, and I operate out of Robert Wood Johnson University Hospital in New Brunswick and Somerset. I was born and raised in northern New Jersey, and for the last several years have been in central New Jersey. I obtained my undergraduate degree in genetics with a minor in Spanish from Rutgers University.
+
+I then completed both medical school and residency training in urology at Rutgers Robert Wood Johnson Medical School. Finally, I completed a three-year fellowship in urogynecology and reconstructive pelvic surgery at Northwell Health. I was drawn to urology because of the opportunity to discuss and normalize personal health issues with patients. Additionally, I felt compelled to choose urology as my specialty because there were so few practicing female urologists. As I progressed through my training, so many of the female patients commented how it was so hard to find a female urologist.
+
+Hearing their stories inspired me to seek further subspecialty training in urogynecology and reconstructive pelvic surgery. I specialize in treating pelvic floor disorders. Some examples include pelvic organ prolapse, stress urinary incontinence, overactive bladder, urethral diverticula, vaginal cysts, genitourinary fistula, mesh complications, and male and female voiding dysfunction. Roughly half the population is female, but only a fraction of resources go into supporting women's healthcare, including pelvic floor disorders. Pelvic floor disorders are very common.
+
+They can significantly affect a woman's quality of life physically, emotionally, and financially. However, many women suffer in silence because these topics can be embarrassing to discuss. I am committed to helping women with pelvic floor disorders improve their lives and reach their potential. Something I want patients to know about me is that I am committed to creating a safe environment to discuss their concerns. I want them to feel seen and heard, and they should know that I will work alongside them to create a treatment plan that aligns with their goals.
 
 About Dr. Tabakin
 
@@ -2114,6 +2124,16 @@ In short: Prolapse surgery restores support for the pelvic organs and can be don
 
 After your prolapse surgery: post-op instructions
 
+### Read the video transcript
+
+After surgery for pelvic organ prolapse, most patients have manageable pain. Generally, all they need are over-the-counter medications, such as ibuprofen or acetaminophen, and if needed, sometimes narcotic medications can be prescribed. After surgery for pelvic organ prolapse, we recommend six weeks of no heavy lifting greater than 15 pounds. This means no exercise, but you can walk, walk around, walk upstairs, walk around the block, all that is encouraged. Regarding bathing, we recommend showers only for six weeks.
+
+No submerging in water, so this means no bathtubs, hot tubs, or pools during this period. After surgery for pelvic organ prolapse, we recommend taking a few days off to see how you feel before driving or returning to work. Also, you should not be driving if you are taking narcotic pain medication. The recovery period after surgery is approximately four to six weeks. However, there are restrictions for six weeks.
+
+For six weeks, no heavy lifting greater than 15 pounds. Also, nothing in the vagina for six weeks, and this includes sexual activity, tampons, or douching. Finally, no submerging in water for six weeks. You can shower, but no hot tubs, bathtubs, or pools. After your procedure, it's important to call us if you're experiencing fever, nausea, vomiting, severe pain, significant vaginal bleeding, which means you're soaking through a pad every one to two hours, or you're unable to urinate.
+
+After you schedule surgery with us for your pelvic organ prolapse, our office will schedule a two-week post-operative visit where we will check your wound and see how you're doing. If you have any questions following your surgery, please call our office.
+
 ## How is prolapse surgery performed?
 
 Prolapse surgery can either be performed vaginally or through a robotic (laparoscopic) approach. Your doctor will help you make an informed decision regarding the best type of surgery for you.
@@ -2138,7 +2158,7 @@ Length of stay depends on what type of surgery you undergo. Some surgeries are d
 
 Learn more from the American Urogynecologic Society patient site, Voices for PFD: Pelvic Organ Prolapse Surgery (https://www.voicesforpfd.org/pelvic-organ-prolapse/treatments/surgery/).
 
-Page updated November 2026.
+Page updated December 2026.
 
 Related pages: Pelvic Organ Prolapse · Robotic Surgery · Vaginal Surgery
 
